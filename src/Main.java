@@ -39,6 +39,7 @@ class Main {
             if (error < toleransi) {
                 System.out.println("\nAkar hampiran ditemukan!");
                 System.out.printf("x ≈ %.6f\n", x1);
+                System.out.println("hidup ini");
                 break;
             }
 
